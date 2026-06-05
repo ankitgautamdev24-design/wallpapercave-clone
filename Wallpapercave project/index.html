@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- --------------------------STYLE--------------------------------------------- -->
+    <link rel="stylesheet" href="/CSS/style.css">
+    <link rel="stylesheet" href="/CSS/media.css">
+
+    <link href='https://fonts.googleapis.com/css?family=Sofia' rel='stylesheet'>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto&family=Roboto+Slab:wght@100&family=Teko:wght@500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+
+    <div id="wrapper">
+
+        <!-- ===============================================HEADER========================================================================== -->
+
+
+        <header>
+
+            <nav>
+                <div class="logo">
+                    <img src="/IMAGES/extra/—Pngtree—sunset palm tree silhouette_6373574.png" alt="Logo Image"
+                        width="100%">
+                    <h1>Wallpapers</h1>
+                </div>
+                <div class="hamburger">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">LATEST</a></li>
+                    <li><a href="#">CATEGORIES
+                        </a></li>
+                    <li><a href="#">UPLOAD</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><button class="login-button" href="#">Login</button></li>
+                    <li><button class="join-button" href="#">Join</button></li>
+                </ul>
+            </nav>
+
+
+        </header>
+
+
+        <!-- ===============================================SECTION Welcome to Wallpapers!========================================================================== -->
+
+
+        <section>
+            <div class="search">
+                <div class="search-text">
+
+                    <div class="bum">
+                        <h1>Welcome to Wallpapers!</h1>
+                        <form class="example" action="/action_page.php">
+                            <input type="text" placeholder="Search Wallpapers.." name="search">
+                            <button type="submit"><i class="fa fa-search"></i></button>
+                        </form>
+                        <div class="icons">
+                            <img src="/IMAGES/extra/kwsf.webp" alt="">
+                            <img src="/IMAGES/extra/kwsi.webp" alt="">
+                            <img src="/IMAGES/extra/kwst.webp" alt="">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===============================================TRENDING========================================================================== -->
+
+        <div class="container">
+            <div class="trending">
+                <h1>TRENDING THIS WEEK</h1>
+                <div id="myBtnContainer">
+                    <button class="btn active" onclick="filterSelection('all')"> Show all</button>
+                    <button class="btn" onclick="filterSelection('acdo')"> Nature</button>
+                    <button class="btn" onclick="filterSelection('animals')"> Animals</button>
+                    <button class="btn" onclick="filterSelection('fruits')"> Fruits</button>
+                    <button class="btn" onclick="filterSelection('colors')"> Colors</button>
+                </div>
+
+                <div class="container2">
+
+                    <div class="filterDiv acdo "><img src="/IMAGES/Acadia National Park/acdo1.jpg" alt="" width="100%">
+
+                    </div>
+
+
+                    <div class="filterDiv colors"><img src="/IMAGES/dark/wp11834603-dark-blue-pc-wallpapers.jpg" alt=""
+                            width="100%"></div>
+
+
+                    <div class="filterDiv acdo"><img src="/IMAGES/Acadia National Park/acdo2.jpg" alt="" width="100%"
+                            class="image">
+                    </div>
+
+                    <div class="filterDiv colors"><img src="/IMAGES/dark/wp9011236-dark-rainy-wallpapers.jpg" alt="">
+                    </div>
+
+                    <div class="filterDiv acdo"><img src="/IMAGES/Acadia National Park/acdo3.jpg" alt="" width="100%">
+                    </div>
+
+
+                    <div class="filterDiv colors"><img src="/IMAGES/dark/uwp3552839.jpeg" alt="" width="100%"></div>
+
+
+                    <div class="filterDiv acdo"><img src="/IMAGES/Acadia National Park/acdo4.jpg" alt="" width="100%">
+                    </div>
+
+                    <div class="filterDiv animals"><img src="/IMAGES/love/wp8572050-teenage-love-wallpapers.jpg" alt=""
+                            width="100%"></div>
+
+
+                    <div class="filterDiv acdo "><img src="/IMAGES/Acadia National Park/acdo5.jpg" alt="" width="100%">
+                    </div>
+
+                    <div class="filterDiv colors"><img src="/IMAGES/dark/uwp3548333.webp" alt=""></div>
+
+                    <div class="filterDiv acdo "><img src="/IMAGES/Acadia National Park/acdo6.jpg" alt="" width="100%">
+                    </div>
+
+                    <div class="filterDiv animals"><img src="/IMAGES/love/wp12063066-teenage-love-wallpapers.jpg"
+                            alt=""></div>
+
+                    <div class="filterDiv acdo"><img src="/IMAGES/Acadia National Park/acdo7.jpg" alt="" width="100%">
+                    </div>
+
+                    <div class="filterDiv fruits"><img src="/IMAGES/love/wp11889178-lovecore-desktop-wallpapers.jpg"
+                            alt=""></div>
+
+                    <div class="filterDiv acdo"><img src="/IMAGES/Acadia National Park/acdo8.jpg" alt="" width="100%">
+                    </div>
+
+                    <div class="filterDiv fruits animals"><img src="/IMAGES/love/wp5318447-gothic-love-wallpapers.jpg"
+                            alt=""></div>
+
+                    <div class="filterDiv acdo"><img src="/IMAGES/Acadia National Park/acdo9.jpg" alt="" width="100%">
+                    </div>
+
+                    <div class="filterDiv fruits"><img src="/IMAGES/Dy0Z5rh-wallpaper-for-pc-laptop.jpg" alt=""
+                            width="100%"></div>
+                    <div class="filterDiv fruits"><img src="/IMAGES/CTF8tP0-wallpaper-for-pc-laptop.jpg" alt=""
+                            width="100%"></div>
+
+                    <div class="filterDiv acdo"><img src="/IMAGES/Acadia National Park/acdo10.jpg" alt="" width="100%">
+                    </div>
+
+
+                </div>
+
+            </div>
+            <div style="text-align: end;"><a href="#" style="color: white;">View more featured wallpapers »</a></div>
+
+        </div>
+
+        <!-- ===============================================FEATURED ALBUMS========================================================================== -->
+
+
+        <div class="container">
+            <div class="featured">
+                <h1 class="fe">FEATURED ALBUMS</h1>
+                <div class="flex-container">
+
+                    <div class="flex-item-left">
+                        <img src="/IMAGES/extra/wp4107196.webp" alt="">
+                        <div class="featured-text">
+                            <a href="#">Great Wall Of China </a>
+                            <a href="#" style="color: #747f8c;">60 Wallpapers</a>
+                        </div>
+                    </div>
+
+                    <div class="flex-item-centre" style="background-color:rgb(5 4 8 / 15%)">
+                        <img src="/IMAGES/extra/wp3497582.webp" alt="">
+                        <div class="featured-text">
+                            <a href="#">Maldives</a>
+                            <a href="#" style="color: #747f8c;">59 Wallpapers</a>
+                        </div>
+                    </div>
+
+                    <div class="flex-item-right">
+                        <img src="/IMAGES/extra/wp4130833.webp" alt="">
+                        <div class="featured-text">
+                            <a href="#">Arc De Triomphe</a>
+                            <a href="#" style="color: #747f8c;">58 Wallpapers</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex-container">
+
+                    <div class="flex-item-left" style="background-color: rgb(5 4 8 / 15%);">
+                        <img src="/IMAGES/extra/C5gsPJq.webp" alt="">
+                        <div class="featured-text">
+                            <a href="#">Santorini </a>
+                            <a href="#" style="color: #747f8c;">58
+                                Wallpapers</a>
+                        </div>
+                    </div>
+
+                    <div class="flex-item-centre">
+                        <img src="/IMAGES/extra/wp1902079.webp" alt="">
+                        <div class="featured-text">
+                            <a href="#">Empire state</a>
+                            <a href="#" style="color: #747f8c;">40 Wallpapers</a>
+                        </div>
+                    </div>
+
+                    <div class="flex-item-right" style="background-color: rgb(5 4 8 / 15%);">
+                        <img src="/IMAGES/extra/wp2192993.webp" alt="">
+                        <div class="featured-text">
+                            <a href="#">Las Vegas Strip</a>
+                            <a href="#" style="color: #747f8c;">57
+                                Wallpapers</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex-container">
+
+                    <div class="flex-item-left">
+                        <img src="/IMAGES/extra/wp4203669.webp" alt="">
+                        <div class="featured-text">
+                            <a href="#">Santa Monica Pier</a>
+                            <a href="#" style="color: #747f8c;">48 Wallpapers</a>
+                        </div>
+                    </div>
+
+                    <div class="flex-item-centre" style="background-color: rgb(5 4 8 / 15%);">
+                        <img src="/IMAGES/extra/wp4202509 (1).webp" alt="">
+                        <div class="featured-text">
+                            <a href="#">Inca Trail</a>
+                            <a href="#" style="color: #747f8c;">55 Wallpapers</a>
+                        </div>
+                    </div>
+
+                    <div class="flex-item-right">
+                        <img src="/IMAGES/extra/JfP0tvJ (2).webp" alt="">
+                        <div class="featured-text">
+                            <a href="#">Central Park</a>
+                            <a href="#" style="color: #747f8c;">49
+                                6Wallpapers</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="flex-container">
+
+                    <div class="flex-item-left" style="background-color: rgb(5 4 8 / 15%);">
+                        <img src="/IMAGES/extra/wp4683788.webp" alt="">
+                        <div class="featured-text">
+                            <a href="#">Joker</a>
+                            <a href="#" style="color: #747f8c;">66 Wallpapers</a>
+                        </div>
+                    </div>
+
+                    <div class="flex-item-centre">
+                        <img src="/IMAGES/extra/s0qJpcO.jpg" alt="">
+                        <div class="featured-text">
+                            <a href="#">Mount Everset</a>
+                            <a href="#" style="color: #747f8c;">30 Wallpapers</a>
+                        </div>
+                    </div>
+
+                    <div class="flex-item-right" style="background-color: rgb(5 4 8 / 15%);">
+                        <img src="/IMAGES/extra/wp4112772.jpg" alt="">
+                        <div class="featured-text">
+                            <a href="#">BTS</a>
+                            <a href="#" style="color: #747f8c;">55 Wallpapers</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="flex-container">
+
+                    <div class="flex-item-left">
+                        <img src="/IMAGES/extra/glacier.webp" alt="">
+                        <div class="featured-text">
+                            <a href="#">Glacier</a>
+                            <a href="#" style="color: #747f8c;">44 Wallpapers</a>
+                        </div>
+                    </div>
+
+                    <div class="flex-item-centre" style="background-color: rgb(5 4 8 / 15%);">
+                        <img src="/IMAGES/extra/blue lagoons.webp" alt="">
+                        <div class="featured-text">
+                            <a href="#">Blue Lagoon</a>
+                            <a href="#" style="color: #747f8c;">36 Wallpapers</a>
+                        </div>
+                    </div>
+
+                    <div class="flex-item-right">
+                        <img src="/IMAGES/extra/falls.webp" alt="">
+                        <div class="featured-text">
+                            <a href="#">Angel Falls</a>
+                            <a href="#" style="color: #747f8c;">15 Wallpapers</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="flex-container">
+
+                    <div class="flex-item-left" style="background-color: rgb(5 4 8 / 15%);">
+                        <img src="/IMAGES/extra/fog.webp" alt="">
+                        <div class="featured-text">
+                            <a href="#">Fog</a>
+                            <a href="#" style="color: #747f8c;">60 Wallpapers</a>
+                        </div>
+                    </div>
+
+                    <div class="flex-item-centre">
+                        <img src="/IMAGES/extra/Dodge car.webp" alt="">
+                        <div class="featured-text">
+                            <a href="#">Dodge Car</a>
+                            <a href="#" style="color: #747f8c;">24 Wallpapers</a>
+                        </div>
+                    </div>
+
+                    <div class="flex-item-right" style="background-color: rgb(5 4 8 / 15%);">
+                        <img src="/IMAGES/extra/gta.webp" alt="">
+                        <div class="featured-text">
+                            <a href="#">GTA San Andreas</a>
+                            <a href="#" style="color: #747f8c;">55 Wallpapers</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===============================================GALLERY========================================================================== -->
+
+
+        <div class="container">
+            <div class="featured">
+                <h1 class="fe">RECENTLY LIKED WALLPAPERS</h1>
+                <div class="gallery-box">
+                    <div class="gallery">
+                        <a target="_blank" href="img_5terre.jpg">
+                            <img src="/IMAGES/gallary/ga1.webp" alt="Cinque Terre" width="600" height="400">
+                        </a>
+
+                    </div>
+
+                    <div class="gallery">
+                        <a target="_blank" href="img_forest.jpg">
+                            <img src="/IMAGES/gallary/ga2.webp" alt="Forest" width="600" height="400">
+                        </a>
+
+                    </div>
+
+                    <div class="gallery">
+                        <a target="_blank" href="img_lights.jpg">
+                            <img src="/IMAGES/gallary/ga3.webp" alt="Northern Lights" width="600" height="400">
+                        </a>
+
+                    </div>
+
+                    <div class="gallery">
+                        <a target="_blank" href="img_mountains.jpg">
+                            <img src="/IMAGES/gallary/ga4.webp" alt="Mountains" width="600" height="400">
+                        </a>
+                    </div>
+
+                    <div class="gallery">
+                        <a target="_blank" href="img_mountains.jpg">
+                            <img src="/IMAGES/gallary/ga5.webp" alt="Mountains" width="600" height="400">
+                        </a>
+                    </div>
+
+                    <div class="gallery">
+                        <a target="_blank" href="img_mountains.jpg">
+                            <img src="/IMAGES/gallary/ga6.webp" alt="Mountains" width="600" height="400">
+                        </a>
+                    </div>
+
+                    <div class="gallery">
+                        <a target="_blank" href="img_mountains.jpg">
+                            <img src="/IMAGES/gallary/ga7.webp" alt="Mountains" width="600" height="400">
+                        </a>
+                    </div>
+
+                    <div class="gallery">
+                        <a target="_blank" href="img_mountains.jpg">
+                            <img src="/IMAGES/gallary/ga8.webp" alt="Mountains" width="600" height="400">
+                        </a>
+                    </div>
+
+                    <div class="gallery">
+                        <a target="_blank" href="img_mountains.jpg">
+                            <img src="/IMAGES/gallary/ga9.webp" alt="Mountains" width="600" height="400">
+                        </a>
+                    </div>
+
+                    <div class="gallery">
+                        <a target="_blank" href="img_mountains.jpg">
+                            <img src="/IMAGES/gallary/ga10.webp" alt="Mountains" width="600" height="400">
+                        </a>
+                    </div>
+
+                    <div class="gallery">
+                        <a target="_blank" href="img_mountains.jpg">
+                            <img src="/IMAGES/gallary/ga11.webp" alt="Mountains" width="600" height="400">
+                        </a>
+                    </div>
+
+                    <div class="gallery">
+                        <a target="_blank" href="img_mountains.jpg">
+                            <img src="/IMAGES/gallary/ga12.webp" alt="Mountains" width="600" height="400">
+                        </a>
+                    </div>
+
+                    <div class="gallery">
+                        <a target="_blank" href="img_mountains.jpg">
+                            <img src="/IMAGES/gallary/ga13.webp" alt="Mountains" width="600" height="400">
+                        </a>
+                    </div>
+
+                    <div class="gallery">
+                        <a target="_blank" href="img_mountains.jpg">
+                            <img src="/IMAGES/gallary/ga14.webp" alt="Mountains" width="600" height="400">
+                        </a>
+                    </div>
+
+                    <div class="gallery">
+                        <a target="_blank" href="img_mountains.jpg">
+                            <img src="/IMAGES/gallary/ga15.webp" alt="Mountains" width="600" height="400">
+                        </a>
+                    </div>
+
+                    <div class="gallery">
+                        <a target="_blank" href="img_mountains.jpg">
+                            <img src="/IMAGES/gallary/ga16.webp" alt="Mountains" width="600" height="400">
+                        </a>
+                    </div>
+
+                    <div class="gallery">
+                        <a target="_blank" href="img_mountains.jpg">
+                            <img src="/IMAGES/gallary/17.webp" alt="Mountains" width="600" height="400">
+                        </a>
+                    </div>
+
+                    <div class="gallery">
+                        <a target="_blank" href="img_mountains.jpg">
+                            <img src="/IMAGES/gallary/18.webp" alt="Mountains" width="600" height="400">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+        <div class="container">
+            <div class="icon-box">
+                <div class="wrapper2">
+                    <div class="icon facebook">
+                        <div class="tooltip">
+                            Facebook
+                        </div>
+                        <span><i class="fab fa-facebook-f"></i></span>
+                    </div>
+                    <div class="icon twitter">
+                        <div class="tooltip">
+                            Twitter
+                        </div>
+                        <span><i class="fab fa-twitter"></i></span>
+                    </div>
+                    <div class="icon instagram">
+                        <div class="tooltip">
+                            Instagram
+                        </div>
+                        <span><i class="fab fa-instagram"></i></span>
+                    </div>
+                    <div class="icon github">
+                        <div class="tooltip">
+                            Github
+                        </div>
+                        <span><i class="fab fa-github"></i></span>
+                    </div>
+                    <div class="icon youtube">
+                        <div class="tooltip">
+                            YouTube
+                        </div>
+                        <span><i class="fab fa-youtube"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===============================================FOOTER========================================================================== -->
+
+
+        <footer>
+            <div id="footerc">
+                <div id="footer">
+
+                    <div id="finfo">
+                        <div class="logo">
+                            <img src="/IMAGES/extra/—Pngtree—sunset palm tree silhouette_6373574.png" alt="Logo Image"
+                                width="100%">
+                            <h1>Wallpapers</h1>
+                        </div>
+                        <p>Wallpaper is an online community of desktop wallpapers enthusiasts. <a href="#"><strong>Join
+                                    now</strong></a> to share and explore tons of collections of awesome wallpapers.</p>
+                    </div>
+
+                    <div id="fpopular">
+                        <h2>Tools</h2>
+                        <ul>
+                            <li><a href="#">Upload a wallpaper</a></li>
+                            <li><a href="#">Latest uploads</a></li>
+                            <li><a href="#">Request a wallpaper</a></li>
+                            <li><a href="#">DMCA policy</a> | <a href="#">DMCA form</a></li>
+                            <li><a href="#">Help &amp; <abbr title="Frequently Asked Questions">FAQs</abbr></a></li>
+                        </ul>
+                    </div>
+
+                    <div id="fnav">
+                        <h2>Info</h2>
+                        <ul>
+                            <li><a href="#">About us</a></li>
+                            <li><a href="#">Community Rules</a></li>
+                            <li><a href="#" rel="nofollow">Terms of Service</a></li>
+                            <li><a href="#" rel="nofollow">Privacy Policy</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <div id="fnav">
+                        <h2>Contact Us</h2>
+                        <ul>
+                            <li><a href="#">About us</a></li>
+                            <li><a href="#">Community Rules</a></li>
+                            <li><a href="#" rel="nofollow">Terms of Service</a></li>
+                            <li><a href="#" rel="nofollow">Privacy Policy</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                    </div>
+
+
+                </div>
+            </div>
+            <div id="rights">
+                <p>Copyright © Wallpaper 2014 - 2023. All Right Reserved.</p>
+            </div>
+            <!-- <a href="#" id="scrollarrow">Scroll up this page</a> -->
+
+        </footer>
+
+    </div>
+
+
+
+    <script src="/JS/logic.js"></script>
+</body>
+
+</html>
